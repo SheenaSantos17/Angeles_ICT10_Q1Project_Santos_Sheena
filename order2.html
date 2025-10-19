@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>♡Order Form♡</title>
+    <style>
+        body {
+            background: linear-gradient(135deg,#FDECEF,#F18CB5  100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            padding-bottom: 50px;
+        }
+        .navbar-custom {
+            background-color: #EB5993; 
+        }
+        .navbar-custom .navbar-brand,
+        .navbar-custom .nav-link {
+            color: #fff;
+        }
+        .navbar-custom .nav-link:hover {
+            color: #d1ecf1; 
+        }
+        .information{
+            background-color: #FDECEF;
+            text-align: center
+        }
+        button{
+              background-color: #D55D8D;
+              color: white;
+              padding: 5px 10px;
+              border: none;
+              border-radius: 5px;
+              margin: 5px;
+              cursor: pointer;
+              font-size: 12px;
+              font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .title{
+            background-color:#FF6699;
+            text-align: center;
+            color: white;
+        }
+        .copyright{
+            background-color: white;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-custom">
+        <div class="container">
+            <a href="index.html"><img src="logo.png" alt width="200" height="auto"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="order2html">Order Now</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact Us</a>
+                    </li>    
+                </ul>
+                  <form>
+                      <input type="email" class="form-control" id="example_Email" placeholder="Search">  
+                      </div>
+                  </form>
+                    <button class="btn btn-dark">SEARCH</button>
+            </div>
+        </div>
+    </nav><br><br>
+    <div class="container container-fluid">
+        <div class="title">
+            <h1><b>♡Food Ordering System ♡</b></h1>
+        </div>
+
+    <div class="information">
+    <h3>Menu:</h3>
+    <input type="checkbox" id="item1" value=100>Latte Macchiato<br>
+    <input type="checkbox" id="item2" value=70>Mocha<br>
+    <input type="checkbox" id="item3" value=115>Iced Latte<br>
+    <input type="checkbox" id="item4" value=90>Espresso<br>
+    <input type="checkbox" id="item5" value=90>Frappucino<br><br>
+
+    <h3>Customer Details:</h3>
+    <input type="text" id="customer" placeholder="Customer Name"><br>
+    <input type="text" id="address" placeholder="Address"><br>
+    <input type="text" id="contact_number" placeholder="Contact Number"><br><br>
+    
+    <button type="submit" py-click="create_order" onclick="order()">Create Order</button><br><br>
+    </div>
+    
+    <div id="order_output1"></div>
+    <div id="order_output2"></div>
+    <div id="order_output3"></div>
+    <div id="show"></div>
+
+    <div class="copyright">
+        <h5>Please be aware that everything you input in this website will be saved by the system.For any concerns or inquiries, feel free to message us.</h5>
+        <h5><b>© SS Food Corporation</b></h5>
+    </div>
+        
+<div class="opening-hours">
+  <i class="fas fa-clock me-2"></i>
+  <span id="openingHours"></span>
+  <h5>Open from 6:00AM to 12:00AM</h5>
+</div>
+    
+    <script type="py" src="main.py"></script>
+</body>
+</html>
